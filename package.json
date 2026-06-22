@@ -1,0 +1,25 @@
+{
+  "name": "petamp-core",
+  "private": false,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "petamp と petamp-visualizer で共有する純粋ロジック (geo/run/path/notation/character/types)。ソースのまま配布し、consumer 側 (Vite + tsc) がコンパイルする。",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@google/genai": "^2.0.1",
+    "idb-keyval": "^6.2.2"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "react": "^19.2.5",
+    "typescript": "~6.0.2"
+  }
+}
